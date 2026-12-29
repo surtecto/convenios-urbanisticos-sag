@@ -234,3 +234,14 @@ footer.pie-sitio a{color:#E4DECD}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.nav,.app{display:none}.cab{background:none;color:#000}}
+
+/* documentos de la ficha */
+.docs{margin:0 16px 12px;display:flex;flex-direction:column;gap:6px}
+.doc{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1px solid var(--linea);border-left:3px solid var(--acento);background:var(--papel);text-decoration:none;color:var(--texto);border-radius:2px}
+.doc:hover{border-left-color:var(--loes)}
+.doc-ic{flex:none;font:600 .66rem var(--f-mono);letter-spacing:.06em;color:var(--acento-txt);background:var(--acento);padding:3px 5px;border-radius:2px;margin-top:2px}
+.doc b{display:block;font:600 .9rem var(--f-texto);color:var(--enlace)}
+.doc small{display:block;font:400 .72rem var(--f-mono);color:var(--texto-3);margin-top:2px}
+.doc-conv{margin:2px 0 0;font-size:.8rem;color:var(--texto-2);line-height:1.4}
+#tVer a.pdf{font:600 .62rem var(--f-mono);letter-spacing:.05em;color:var(--enlace);border:1px solid currentColor;padding:0 3px;border-radius:2px;text-decoration:none;margin-left:3px;vertical-align:1px}
+#tVer a.pdf:hover{background:var(--enlace);color:var(--fondo)}

@@ -22,6 +22,7 @@ lib/                    Leaflet local
 fonts/                  tipografías woff2 locales
 data/                   datos livianos para el plano
 descargas/              datos completos para descargar
+documentos/ordenanzas/  PDF de cada ordenanza homologatoria (copia del archivo del H.C.D.)
 ```
 
 No usa compilación ni dependencias externas salvo los fondos de mapa. Para verlo en local: `python3 -m http.server` en esta carpeta y abrir `http://localhost:8000`.

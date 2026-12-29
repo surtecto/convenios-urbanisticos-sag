@@ -24,7 +24,7 @@ const locOf = r => {
 };
 const anioOf = r => r.anio_homologacion || r.anio || null;
 
-const DATA_V = "20261029b";   // cambiar al actualizar los datos
+const DATA_V = "20261229a";   // cambiar al actualizar los datos
 let REC = [], META = null, sel = null;
 const layerById = {};
 const state = { est: new Set(Object.keys(EST)), tipo: new Set(Object.keys(TIPOS)), loc: "", q: "", ver: new Set(Object.keys(ARBA)) };
@@ -236,6 +236,7 @@ function select(id, volar) {
       <div class="ord">${r.estado === "homologado" ? "Ord. " + esc(r.ordenanza) + (r.fecha_sancion ? " · " + fecha(r.fecha_sancion) : "") : esc(ESTLBL[r.estado] || r.estado) + " · " + (anioOf(r) || "")}${r.normas_relacionadas ? " · rel. " + esc(r.normas_relacionadas) : ""}</div></div>
       <button class="x" id="cerrar" type="button" aria-label="Cerrar ficha">×</button></header>
     ${cif.length ? `<div class="cifras">${cif.map(([v, t]) => `<div><b>${v}</b><span>${t}</span></div>`).join("")}</div>` : ""}
+    ${docsFicha(r)}
     <dl>${fila("Tipo", r.estado === "homologado" ? esc(TIPOS[r.tipo] || "") : "—")}
     ${fila("Localidad", esc(r.localidad))}
     ${fila("Nomenclatura", esc(r.nomenclatura), "mono")}
@@ -392,6 +393,13 @@ function gArba() {
 
 /* ---------------- verificación ---------------- */
 function verificacion() { verFiltros(); verTabla(); }
+function docsFicha(r) {
+  const ds = r.documentos || [];
+  if (!ds.length && !r.convenio_expediente) return "";
+  const links = ds.map(x => `<a class="doc" href="${esc(x.archivo)}" target="_blank" rel="noopener"><span class="doc-ic">PDF</span><span><b>${esc(x.titulo)}</b><small>${x.paginas} p. · ${fmt(x.kb)} KB · ${esc(x.origen)}</small></span></a>`).join("");
+  const conv = r.convenio_expediente ? `<p class="doc-conv"><b>Texto del convenio${r.convenio_expediente.startsWith("Modelo") ? " (modelo autorizado)" : ""}:</b> no se halló copia firmada en los archivos consultados. Obra en ${esc(r.convenio_expediente.charAt(0).toLowerCase() + r.convenio_expediente.slice(1))}.</p>` : "";
+  return `<div class="docs">${links}${conv}</div>`;
+}
 function verFiltros() {
   const V = META.verificacion.subdivision_arba;
   const f = $("#fVer");
@@ -406,12 +414,12 @@ function verFiltros() {
 function verTabla() {
   const rs = REC.filter(r => r.estado === "homologado" && state.ver.has(r.subdivision_arba || "sin_dato")).sort((a, b) => String(a.fecha_sancion).localeCompare(String(b.fecha_sancion)));
   $("#tVer tbody").innerHTML = rs.map(r => `<tr data-id="${r.id}" tabindex="0">
-    <td class="n">${esc(r.ordenanza)}</td><td class="n">${fecha(r.fecha_sancion)}</td>
+    <td class="n">${esc(r.ordenanza)}${r.documentos && r.documentos[0] ? ` <a class="pdf" href="${esc(r.documentos[0].archivo)}" target="_blank" rel="noopener" title="Abrir la Ordenanza ${esc(r.ordenanza)} (PDF)">PDF</a>` : ""}</td><td class="n">${fecha(r.fecha_sancion)}</td>
     <td><span class="parte">${esc(r.partes)}</span></td><td>${esc(r.localidad)}</td>
     <td><span class="sw" style="background:var(--t${r.tipo});margin-right:5px"></span>${r.tipo}</td>
     <td>${estadoArba(r.subdivision_arba || "sin_dato")}</td><td><div class="obs">${esc(r.dominio_arba || "")}</div></td></tr>`).join("");
 }
-$("#tVer").addEventListener("click", e => { const tr = e.target.closest("tr[data-id]"); if (tr) { ir(tr.dataset.id); } });
+$("#tVer").addEventListener("click", e => { if (e.target.closest("a")) return; const tr = e.target.closest("tr[data-id]"); if (tr) { ir(tr.dataset.id); } });
 $("#tVer").addEventListener("keydown", e => { if (e.key === "Enter") { const tr = e.target.closest("tr[data-id]"); if (tr) ir(tr.dataset.id); } });
 
 /* ---------------- método ---------------- */

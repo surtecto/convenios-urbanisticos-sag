@@ -1,6 +1,6 @@
 {
  "titulo": "Convenios urbanísticos de San Andrés de Giles 2008-2026",
- "version": "2026-10-29",
+ "version": "2026-12-29",
  "autor": "Arq. Juan Patricio Addesso – Mat. CAPBA 020811",
  "descripcion": "Base de convenios urbanísticos homologados por el H.C.D. de San Andrés de Giles, conciliada con el registro «Gestión de suelo 2009-2026» de la Dirección de Planeamiento y Obras Particulares.",
  "advertencias": [
@@ -106,7 +106,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1510-10.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 1510/10",
+     "archivo": "documentos/ordenanzas/Ord-1510-10.pdf",
+     "paginas": 1,
+     "kb": 23,
+     "origen": "archivo del H.C.D., pasado de Word a PDF",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1510-10.pdf"
+    }
+   ],
+   "convenio_expediente": "Anexo I de la ordenanza · expte. 4101-0548-D/10",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-002",
@@ -153,7 +167,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1674-13.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 1674/13",
+     "archivo": "documentos/ordenanzas/Ord-1674-13.pdf",
+     "paginas": 2,
+     "kb": 86,
+     "origen": "archivo del H.C.D., pasado de Word a PDF",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1674-13.pdf"
+    }
+   ],
+   "convenio_expediente": "Boleto de permuta, anexo I de la ordenanza · expte. 4101-315/2013",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-003",
@@ -199,7 +227,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1704-13.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 1704/13",
+     "archivo": "documentos/ordenanzas/Ord-1704-13.pdf",
+     "paginas": 1,
+     "kb": 69,
+     "origen": "archivo del H.C.D., pasado de Word a PDF",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1704-13.pdf"
+    }
+   ],
+   "convenio_expediente": "Anexo I de la ordenanza · expte. 4101-0479/12",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-004",
@@ -246,7 +288,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1755-14.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 1755/14",
+     "archivo": "documentos/ordenanzas/Ord-1755-14.pdf",
+     "paginas": 2,
+     "kb": 90,
+     "origen": "archivo del H.C.D., pasado de Word a PDF",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1755-14.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-0234-D/2014, fs. 1/4",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-005",
@@ -292,7 +348,30 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1815-14.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 1815/14",
+     "archivo": "documentos/ordenanzas/Ord-1815-14.pdf",
+     "paginas": 2,
+     "kb": 90,
+     "origen": "archivo del H.C.D., pasado de Word a PDF",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1815-14.pdf"
+    },
+    {
+     "tipo": "adenda",
+     "titulo": "Ordenanza 2030/17 · homologa la adenda",
+     "archivo": "documentos/ordenanzas/Ord-2030-17.pdf",
+     "paginas": 2,
+     "kb": 340,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2030-17.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-0643-D/2014 (convenio del 01-10-2014 y anexos)",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-006",
@@ -338,7 +417,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1833-15.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 1833/15",
+     "archivo": "documentos/ordenanzas/Ord-1833-15.pdf",
+     "paginas": 2,
+     "kb": 87,
+     "origen": "archivo del H.C.D., pasado de Word a PDF",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1833-15.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-0735-D/2014 (convenio del 04-03-2015 y anexos)",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-007",
@@ -382,7 +475,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1841-15.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 1841/15",
+     "archivo": "documentos/ordenanzas/Ord-1841-15.pdf",
+     "paginas": 2,
+     "kb": 90,
+     "origen": "archivo del H.C.D., pasado de Word a PDF",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1841-15.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-0734-D/2014 (convenios del 22-12-2014 y del 30-01-2015)",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-008",
@@ -426,7 +533,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1964-16.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 1964/16",
+     "archivo": "documentos/ordenanzas/Ord-1964-16.pdf",
+     "paginas": 2,
+     "kb": 78,
+     "origen": "archivo del H.C.D., pasado de Word a PDF",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1964-16.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-0621-D/2016, fs. 38/43",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-009",
@@ -472,7 +593,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1990-17.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 1990/17",
+     "archivo": "documentos/ordenanzas/Ord-1990-17.pdf",
+     "paginas": 3,
+     "kb": 344,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1990-17.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-0622-D/2016, fs. 31/37",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-010",
@@ -505,7 +640,21 @@
    "fuentes": [
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1995-17.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 1995/17",
+     "archivo": "documentos/ordenanzas/Ord-1995-17.pdf",
+     "paginas": 3,
+     "kb": 357,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-1995-17.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-0887-G/2016, fs. 39/45",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-011",
@@ -538,7 +687,21 @@
    "fuentes": [
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2357-21.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2357/21",
+     "archivo": "documentos/ordenanzas/Ord-2357-21.pdf",
+     "paginas": 2,
+     "kb": 541,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2357-21.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-0217-D/2015 (convenio del 26-03-2015 y adenda)",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-012",
@@ -571,7 +734,21 @@
    "fuentes": [
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2384-21.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2384/21",
+     "archivo": "documentos/ordenanzas/Ord-2384-21.pdf",
+     "paginas": 2,
+     "kb": 460,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2384-21.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-10652/21, fs. 74/81",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-013",
@@ -615,7 +792,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2385-21.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2385/21",
+     "archivo": "documentos/ordenanzas/Ord-2385-21.pdf",
+     "paginas": 2,
+     "kb": 456,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2385-21.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-7634-D/2020, fs. 53/56",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-014",
@@ -706,7 +897,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2389-21.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2389/21",
+     "archivo": "documentos/ordenanzas/Ord-2389-21.pdf",
+     "paginas": 3,
+     "kb": 474,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2389-21.pdf"
+    }
+   ],
+   "convenio_expediente": "Modelo de convenio, expte. 4101-10.572-0-2021, fs. 113/129",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-015",
@@ -753,7 +958,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2390-21.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2390/21",
+     "archivo": "documentos/ordenanzas/Ord-2390-21.pdf",
+     "paginas": 3,
+     "kb": 468,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2390-21.pdf"
+    }
+   ],
+   "convenio_expediente": "Modelo de convenio, expte. 4101-11.270-0-2021, fs. 52/79",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-016",
@@ -801,7 +1020,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2391-21.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2391/21",
+     "archivo": "documentos/ordenanzas/Ord-2391-21.pdf",
+     "paginas": 3,
+     "kb": 487,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2391-21.pdf"
+    }
+   ],
+   "convenio_expediente": "Modelo de convenio, expte. 4101-10.639-0-2021, fs. 35/52",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-017",
@@ -847,7 +1080,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2420-21.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2420/21",
+     "archivo": "documentos/ordenanzas/Ord-2420-21.pdf",
+     "paginas": 2,
+     "kb": 652,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2420-21.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-10254/21, fs. 32/39",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-018",
@@ -891,7 +1138,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2437-21.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2437/21",
+     "archivo": "documentos/ordenanzas/Ord-2437-21.pdf",
+     "paginas": 2,
+     "kb": 462,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2437-21.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-10378/21, fs. 37/42",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-019",
@@ -935,7 +1196,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2439-21.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2439/21",
+     "archivo": "documentos/ordenanzas/Ord-2439-21.pdf",
+     "paginas": 3,
+     "kb": 468,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2439-21.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-11297/21, fs. 67/74",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-020",
@@ -981,7 +1256,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2452-21.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2452/21",
+     "archivo": "documentos/ordenanzas/Ord-2452-21.pdf",
+     "paginas": 2,
+     "kb": 463,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2452-21.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-11305/21, fs. 43/51",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-021",
@@ -1025,7 +1314,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2465-22.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2465/22",
+     "archivo": "documentos/ordenanzas/Ord-2465-22.pdf",
+     "paginas": 2,
+     "kb": 401,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2465-22.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-11180/21, fs. 44/49",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-022",
@@ -1069,7 +1372,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2470-22.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2470/22",
+     "archivo": "documentos/ordenanzas/Ord-2470-22.pdf",
+     "paginas": 2,
+     "kb": 476,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2470-22.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-11230/21, fs. 52/59",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-023",
@@ -1113,7 +1430,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2490-22.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2490/22",
+     "archivo": "documentos/ordenanzas/Ord-2490-22.pdf",
+     "paginas": 2,
+     "kb": 457,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2490-22.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-12319/21, fs. 47/54",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-024",
@@ -1157,7 +1488,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2550-22.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2550/22",
+     "archivo": "documentos/ordenanzas/Ord-2550-22.pdf",
+     "paginas": 2,
+     "kb": 429,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2550-22.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-12500-0-2021, fs. 53/60",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-025",
@@ -1201,7 +1546,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2587-23.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2587/23",
+     "archivo": "documentos/ordenanzas/Ord-2587-23.pdf",
+     "paginas": 2,
+     "kb": 539,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2587-23.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-13122/22, fs. 58/66 (convenio y adenda)",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-026",
@@ -1263,7 +1622,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2635-23.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2635/23",
+     "archivo": "documentos/ordenanzas/Ord-2635-23.pdf",
+     "paginas": 3,
+     "kb": 419,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2635-23.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-17736/23, fs. 141/164",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-027",
@@ -1307,7 +1680,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2636-23.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2636/23",
+     "archivo": "documentos/ordenanzas/Ord-2636-23.pdf",
+     "paginas": 2,
+     "kb": 519,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2636-23.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-14442/22, fs. 62/68",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-028",
@@ -1342,7 +1729,21 @@
    "fuentes": [
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2686-24.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2686/24",
+     "archivo": "documentos/ordenanzas/Ord-2686-24.pdf",
+     "paginas": 2,
+     "kb": 505,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2686-24.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-14988/22, fs. 101/111",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-029",
@@ -1375,7 +1776,21 @@
    "fuentes": [
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2706-24.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2706/24",
+     "archivo": "documentos/ordenanzas/Ord-2706-24.pdf",
+     "paginas": 2,
+     "kb": 528,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2706-24.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-19673/24, fs. 56/62",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-030",
@@ -1419,7 +1834,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2719-24.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2719/24",
+     "archivo": "documentos/ordenanzas/Ord-2719-24.pdf",
+     "paginas": 2,
+     "kb": 634,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2719-24.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-14643/22, fs. 40/47",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-031",
@@ -1463,7 +1892,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2720-24.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2720/24",
+     "archivo": "documentos/ordenanzas/Ord-2720-24.pdf",
+     "paginas": 2,
+     "kb": 632,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2720-24.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-15650/22, fs. 46/53",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-032",
@@ -1507,7 +1950,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2721-24.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2721/24",
+     "archivo": "documentos/ordenanzas/Ord-2721-24.pdf",
+     "paginas": 2,
+     "kb": 633,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2721-24.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-18142/23, fs. 44/51",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-033",
@@ -1542,7 +1999,21 @@
    "fuentes": [
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2755-25.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2755/25",
+     "archivo": "documentos/ordenanzas/Ord-2755-25.pdf",
+     "paginas": 2,
+     "kb": 622,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2755-25.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-20474-0-2024",
+   "texto_convenio": "no_hallado"
   },
   {
    "id": "CU-034",
@@ -1586,7 +2057,21 @@
     "Digesto H.C.D. (texto sancionado)",
     "Catastro ARBA 09-2026",
     "Registro «Gestión de suelo 2009-2026» (DPyOP)"
-   ]
+   ],
+   "pdf_ordenanza": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2766-25.pdf",
+   "documentos": [
+    {
+     "tipo": "ordenanza",
+     "titulo": "Ordenanza 2766/25",
+     "archivo": "documentos/ordenanzas/Ord-2766-25.pdf",
+     "paginas": 3,
+     "kb": 629,
+     "origen": "archivo del H.C.D.",
+     "url": "https://surtecto.github.io/convenios-urbanisticos-sag/documentos/ordenanzas/Ord-2766-25.pdf"
+    }
+   ],
+   "convenio_expediente": "Expte. 4101-22349/25, fs. 43/50",
+   "texto_convenio": "no_hallado"
   }
  ],
  "verificacion": {

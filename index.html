@@ -11,7 +11,7 @@
 <link rel="preload" href="fonts/im-fell-english-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="lib/leaflet.css">
-<link rel="stylesheet" href="css/estilo.css?v=20261029b">
+<link rel="stylesheet" href="css/estilo.css?v=20261229a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231C1A14'/%3E%3Crect x='6' y='6' width='9' height='9' fill='%23C8973A'/%3E%3Crect x='17' y='6' width='9' height='9' fill='%237BAF5E'/%3E%3Crect x='6' y='17' width='9' height='9' fill='%237BAF5E'/%3E%3Crect x='17' y='17' width='9' height='9' fill='%23F4F0E6'/%3E%3C/svg%3E">
 <script>try{const t=localStorage.getItem("cu-sag-tema");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
@@ -98,10 +98,11 @@
 <section id="datos" class="sec">
   <header><span class="n">III</span><h2>Datos</h2><p>Todo lo que alimenta esta página, para abrir en QGIS, una planilla o un programa propio.</p></header>
   <div class="descargas">
-    <a class="dl" href="descargas/convenios_urbanisticos_sag.json" download><span class="fmt">JSON · 59 KB</span><b>Base de convenios</b><p>Los 35 convenios homologados por el H.C.D. (34 ordenanzas), con fechas, cifras, contraprestaciones, registro de la Dirección y estado ARBA. Incluye resumen y marco normativo.</p><span class="ir">Descargar ↓</span></a>
-    <a class="dl" href="descargas/SIG_Convenios_SAG.gpkg" download><span class="fmt">GeoPackage · 204 KB</span><b>SIG de convenios</b><p>Capas <span class="mono">convenios</span> (34 áreas) y <span class="mono">zona_cou_sujeta_convenio</span>. EPSG:4326.</p><span class="ir">Descargar ↓</span></a>
+    <a class="dl" href="descargas/convenios_urbanisticos_sag.json" download><span class="fmt">JSON · 77 KB</span><b>Base de convenios</b><p>Los 35 convenios homologados por el H.C.D. (34 ordenanzas), con fechas, cifras, contraprestaciones, registro de la Dirección y estado ARBA. Incluye resumen y marco normativo.</p><span class="ir">Descargar ↓</span></a>
+    <a class="dl" href="descargas/SIG_Convenios_SAG.gpkg" download><span class="fmt">GeoPackage · 220 KB</span><b>SIG de convenios</b><p>Capas <span class="mono">convenios</span> (34 áreas) y <span class="mono">zona_cou_sujeta_convenio</span>. EPSG:4326.</p><span class="ir">Descargar ↓</span></a>
     <a class="dl" href="descargas/convenios_sag.geojson" download><span class="fmt">GeoJSON · 149 KB</span><b>Áreas convenidas</b><p>Los 34 polígonos de los convenios homologados con todos sus atributos, sin simplificar. Para web y para QGIS.</p><span class="ir">Descargar ↓</span></a>
-    <a class="dl" href="descargas/convenios_sag.csv" download><span class="fmt">CSV · 45 KB</span><b>Tabla plana</b><p>Los 34 convenios homologados en una sola tabla, con coordenadas del punto representativo. UTF-8.</p><span class="ir">Descargar ↓</span></a>
+    <a class="dl" href="descargas/ordenanzas_homologatorias_sag.zip" download><span class="fmt">ZIP · 13 MB</span><b>Ordenanzas homologatorias</b><p>Las 34 ordenanzas que homologan o autorizan los convenios, más la 2030/17 que homologa la adenda del convenio García 2014. Un PDF por norma; cada uno también se abre desde su ficha.</p><span class="ir">Descargar ↓</span></a>
+    <a class="dl" href="descargas/convenios_sag.csv" download><span class="fmt">CSV · 48 KB</span><b>Tabla plana</b><p>Los 34 convenios homologados en una sola tabla, con coordenadas del punto representativo. UTF-8.</p><span class="ir">Descargar ↓</span></a>
   </div>
 </section>
 
@@ -118,6 +119,7 @@
         <dt><span class="estado" style="--c:var(--medio)">Aproximada</span></dt><dd>Se dibujan las manzanas o parcelas resultantes de la subdivisión, o un conjunto mayor que la contiene.</dd>
         <dt><span class="estado" style="--c:var(--no)">Inferida</span></dt><dd>La nomenclatura no figura; se ubica por superficie, titular, calles o antecedentes. Línea punteada en el plano.</dd>
       </dl>
+      <p><b>Documentos.</b> Cada ficha abre el PDF de su ordenanza, tomado de la copia del archivo del H.C.D. Las ocho anteriores a 2017 están guardadas en Word y se pasaron a PDF sin tocar el texto. El texto firmado de los convenios no se publica: las ordenanzas lo citan como anexo o por las fojas del expediente municipal, y en los archivos consultados sólo aparecieron borradores previos que no coinciden con lo aprobado. La ficha indica en qué expediente y a qué fojas obra cada uno.</p>
       <p><b>Verificación catastral.</b> Para cada convenio se revisó si la subdivisión o la transferencia pactada figura en ARBA y a nombre de quién. Los titulares sólo se nombran cuando son parte del convenio, porque así aparecen en la ordenanza publicada. No se revisaron escrituras, planos de mensura en trámite ni obras.</p>
       <h3 style="margin-top:22px">Advertencias</h3>
       <ul class="adv" id="adv"></ul>
@@ -131,6 +133,7 @@
         <li>Registro «Gestión de suelo 2009-2026», Dirección de Planeamiento y Obras Particulares.</li>
         <li>Parcelario ARBA, corte del 09-09-2026.</li>
         <li>Parcelario y zonificación del Código de Ordenamiento Urbano 2026 (Visor COU).</li>
+        <li>Copia del archivo de ordenanzas del H.C.D. (septiembre de 2026), originales en PDF y Word.</li>
         <li>Archivos de convenios de la Municipalidad (borradores, cálculos y notas).</li>
         <li><a href="https://surtecto.github.io/WEB-Plan-SAG-V3/">Plan de Ordenamiento Territorial SAG</a>.</li>
       </ul>
@@ -148,7 +151,7 @@
 <div class="tip" id="tip" hidden></div>
 
 <script src="lib/leaflet.js"></script>
-<script src="js/app.js?v=20261029b"></script>
+<script src="js/app.js?v=20261229a"></script>
 <script src="firma.js" defer></script>
 </body>
 </html>
