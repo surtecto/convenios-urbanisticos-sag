@@ -24,7 +24,7 @@ const locOf = r => {
 };
 const anioOf = r => r.anio_homologacion || r.anio || null;
 
-const DATA_V = "20261229a";   // cambiar al actualizar los datos
+const DATA_V = "20261229b";   // cambiar al actualizar los datos
 let REC = [], META = null, sel = null;
 const layerById = {};
 const state = { est: new Set(Object.keys(EST)), tipo: new Set(Object.keys(TIPOS)), loc: "", q: "", ver: new Set(Object.keys(ARBA)) };
@@ -397,7 +397,7 @@ function docsFicha(r) {
   const ds = r.documentos || [];
   if (!ds.length && !r.convenio_expediente) return "";
   const links = ds.map(x => `<a class="doc" href="${esc(x.archivo)}" target="_blank" rel="noopener"><span class="doc-ic">PDF</span><span><b>${esc(x.titulo)}</b><small>${x.paginas} p. · ${fmt(x.kb)} KB · ${esc(x.origen)}</small></span></a>`).join("");
-  const conv = r.convenio_expediente ? `<p class="doc-conv"><b>Texto del convenio${r.convenio_expediente.startsWith("Modelo") ? " (modelo autorizado)" : ""}:</b> no se halló copia firmada en los archivos consultados. Obra en ${esc(r.convenio_expediente.charAt(0).toLowerCase() + r.convenio_expediente.slice(1))}.</p>` : "";
+  const conv = r.convenio_expediente ? `<p class="doc-conv"><b>Texto del convenio${r.convenio_expediente.startsWith("Modelo") ? " (modelo autorizado)" : ""}:</b> no se halló copia firmada en los archivos consultados. Obra en ${esc((c => c.charAt(0).toLowerCase() + c.slice(1))(r.convenio_expediente.replace(/^Modelo de convenio, /, "")))}.</p>` : "";
   return `<div class="docs">${links}${conv}</div>`;
 }
 function verFiltros() {
